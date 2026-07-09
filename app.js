@@ -1,4 +1,4 @@
-let cart = [1200, 500, 800]     // cart products
+const cart = [1200, 500, 800]     // cart products
 
 let sum = 0
 
